@@ -2,7 +2,7 @@
 
 ## Overview
 
-Pada Final Project, mahasiswa membuat sebuah aplikasi **full-stack** berdasarkan studi kasus yang dipilih sendiri.
+Final Project LBE 2026, yaitu membuat sebuah aplikasi **full-stack** berdasarkan studi kasus yang dipilih sendiri seputar masalah di ITS.
 
 Aplikasi harus memiliki:
 
@@ -45,19 +45,11 @@ Contoh:
 ### Mahasiswa
 
 - Login
-- Melihat daftar barang
 - Mencari barang
-- Membuat laporan barang
-- Melihat detail laporan
-- Mengubah laporan
-- Menghapus laporan
 
 ### Admin
 
 - Login
-- Melihat seluruh laporan
-- Mengelola laporan
-- Mengelola kategori
 - Mengelola user
 
 ---
